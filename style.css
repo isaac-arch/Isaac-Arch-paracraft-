@@ -1,0 +1,28 @@
+/* style.css - ParaCraft */
+:root {
+  --accent:#1a73e8;
+  --muted:#6b7280;
+  --card:#ffffff;
+  --bg:#f8fbff;
+}
+body { background:var(--bg); color:#0b2545; }
+h2,h3,h4 { color:#0b2545; }
+.card { background:var(--card); border-radius:10px; box-shadow:0 8px 30px rgba(10,25,70,0.06); padding:14px; }
+
+/* route card example */
+.route-card { width:260px; background:white; padding:12px; border-radius:8px; box-shadow:0 4px 14px rgba(10,25,70,0.04); }
+
+/* preview fade in */
+#previewBox.fade { opacity:0; transform:translateY(6px); transition: opacity 0.4s ease, transform 0.35s ease; }
+#previewBox.visible { opacity:1; transform:none; }
+
+/* buttons */
+button, .btn {
+  border: none; cursor:pointer; font-weight:600; border-radius:8px;
+}
+button:active{ transform:translateY(1px); }
+
+/* responsive */
+@media (max-width:900px) {
+  main section { grid-template-columns:1fr !important; }
+}
